@@ -65,6 +65,7 @@ github:Hongaver/dsh-context-butler
 ```
 
 或完整地址 `https://github.com/Hongaver/dsh-context-butler`。DSH 的插件安装规范支持 git shorthand、仓库 URL 与本地绝对路径。
+按 git 来源安装需要本机 PATH 中有可用的 `git`。
 
 ### 手动安装
 

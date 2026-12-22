@@ -1,0 +1,7 @@
+- insert:
+    - id: context-butler
+      name: 'dsh-context-butler'
+      config:
+        timezone: Asia/Shanghai
+        auto: true
+        intervalMinutes: 10

@@ -1,0 +1,48 @@
+{
+  "name": "dsh-context-butler",
+  "version": "1.0.0",
+  "description": "DSH 上下文管家：跨会话全量检索、按天上下文日报、待办清单，以及与 dsh-prime-memory 记忆导入通道对接的 .mem / JSON 记忆包导出。每日自动把当天所有会话整理成 Markdown 日报，并作为工具暴露给模型调用。(Context butler for DeepSeek Harness: cross-session transcript search, daily digest of all sessions, todo list, and memory-package export compatible with dsh-prime-memory.)",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "test",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test": "node --test test/core.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Hongaver",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "context",
+    "digest",
+    "memory",
+    "search",
+    "todo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hongaver/dsh-context-butler.git"
+  },
+  "homepage": "https://github.com/Hongaver/dsh-context-butler#readme",
+  "bugs": {
+    "url": "https://github.com/Hongaver/dsh-context-butler/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
